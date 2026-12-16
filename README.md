@@ -198,10 +198,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-PowerShell   1 hr 50 mins          ██████████░░░░░░░░░░░░░░░   40.24 %
-Other        1 hr 20 mins          ███████▒░░░░░░░░░░░░░░░░░   29.38 %
-JavaScript   1 hr 13 mins          ██████▓░░░░░░░░░░░░░░░░░░   26.73 %
-Bash         10 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 %
+JavaScript   2 hrs 40 mins         ████████░░░░░░░░░░░░░░░░░   31.76 %
+PowerShell   2 hrs 9 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.62 %
+Other        1 hr 53 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.44 %
+Markdown     51 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.12 %
+Git Config   19 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 %
 ```
 
 <!--END_SECTION:waka-->
